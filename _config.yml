@@ -33,3 +33,9 @@ defaults:
       path: "announce/termspreview/*"
     values:
       sitemap: false
+  -
+    scope:
+      path: "index2026.html"
+    values:
+      published: false
+      sitemap: false
